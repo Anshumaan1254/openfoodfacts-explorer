@@ -1,2 +1,0 @@
-echo "Running formatter before commit..."
-pnpm run format:changed
